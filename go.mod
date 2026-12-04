@@ -175,7 +175,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/exp v0.0.0-20230321023759-10a507213a29 // indirect
-	golang.org/x/mobile v0.0.0-20260312152759-81488f6aeb60 // indirect
+	golang.org/x/mobile v0.0.0-20210901025245-1fde1d6c3ca1 // indirect
 	golang.org/x/mod v0.41.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
@@ -203,6 +203,7 @@ replace (
 	github.com/yuin/goldmark => github.com/yuin/goldmark v1.8.2
 	go.mongodb.org/mongo-driver => go.mongodb.org/mongo-driver v1.17.9
 	golang.org/x/image => golang.org/x/image v0.42.0
+	golang.org/x/mobile => golang.org/x/mobile v0.0.0-20210901025245-1fde1d6c3ca1
 	golang.org/x/mod => golang.org/x/mod v0.41.0
 	golang.org/x/net => golang.org/x/net v0.62.0
 	golang.org/x/text => golang.org/x/text v0.43.0
